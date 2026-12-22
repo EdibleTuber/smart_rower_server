@@ -3,6 +3,7 @@ name = "smart-rower-server"
 version = "0.1.0"
 description = "mitmproxy addon for Ergatta rower offline use"
 readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.11"
 dependencies = [
     "mitmproxy>=10.0.0",

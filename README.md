@@ -196,3 +196,7 @@ To capture responses from the real Ergatta server:
 2. Run mitmproxy in transparent mode
 3. Make requests from the rower
 4. Save responses to `data/responses/`
+
+## License
+
+MIT, see `LICENSE`.
