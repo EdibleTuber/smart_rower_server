@@ -135,9 +135,3 @@ After getting everything working, the rower suddenly couldn't connect at all - s
 **The fix**: Ultimately resolved itself after band switching and ARP cache flushing - transient network state from the router reboot.
 
 **Lesson**: Not every problem is a code problem. When the AI debugging loop hits infrastructure, you need to step back and check the physical/network layer. AI can help narrow it down systematically, but you still need hands on the hardware.
-
----
-
-## Self-Hosting LLMs (Pain Points)
-
-*TODO: Notes on local LLM experiences, if including in talk*
