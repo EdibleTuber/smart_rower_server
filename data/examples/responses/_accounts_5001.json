@@ -1,0 +1,15 @@
+{
+  "message": "ok",
+  "data": {
+    "billing_state": {
+      "state": "Active",
+      "isFreeVersion": false
+    },
+    "cbSubscriptionId": "example-subscription-id",
+    "rootUserId": 1001,
+    "countryCode": "US",
+    "partner": null,
+    "id": 5001,
+    "created_at": "2024-01-01T00:00:00.000Z"
+  }
+}

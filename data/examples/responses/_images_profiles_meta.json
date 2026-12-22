@@ -1,0 +1,9 @@
+{
+  "message": "ok",
+  "data": {
+    "host": "images.ergatta.com",
+    "signedURL": null,
+    "expiresAt": "2025-03-04T21:35:26.320028746Z",
+    "keyPairId": "EXAMPLE_PLACEHOLDER"
+  }
+}

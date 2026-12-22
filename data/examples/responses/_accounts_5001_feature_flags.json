@@ -1,0 +1,16 @@
+{
+  "message": "success",
+  "data": {
+    "accountID": 5001,
+    "canaryUpdateChannel": true,
+    "liveRaceUI": true,
+    "gameInfinity": true,
+    "classes": true,
+    "updateChannels": [
+      {
+        "name": "Main",
+        "baseUrl": "https://appupdates.ergatta.com/Seaborn/$APPLICATION_ID/main"
+      }
+    ]
+  }
+}

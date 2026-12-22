@@ -1,0 +1,19 @@
+ChallengeDetails               PushProgramWithDetailedReport
+ChallengeOptIns                PushProgramWorkouts          
+ChallengeResults               PushPrograms                 
+CompletionCountView            RecentCompetitors            
+Favorites                      Relationship                 
+InfinityCampaign               RivalWorkouts                
+InfinityCampaignSegment        Sessions                     
+InfinityCampaignWorkout        SpeedRecord                  
+Interval                       StarCountView                
+Milestone                      Survey                       
+MilestoneUserInfo              TransactionIntervalResult    
+Notifications                  WorkoutEstimates             
+PairedHeartRateMonitors        WorkoutHistory               
+PrivateChallengeResults        WorkoutRecommendations       
+PrivateChallenges              WorkoutSaverTransactions     
+ProgressivePushProgramReports  Workouts                     
+ProgressivePushPrograms        android_metadata             
+PushProgramAndReport           room_master_table            
+PushProgramReports

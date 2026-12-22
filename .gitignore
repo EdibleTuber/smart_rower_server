@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+db_env/
+
+# Environment files
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large Binary Files - Research Artifacts
+*.burp
+*.pcapng
+*.pcap
+*.apk
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Large Data Files
+*.csv
+research/
+
+# User-specific data (do not commit)
+data/users.json
+data/workout_history/
+data/sample_responses/
+
+# Presentations (large PowerPoint files)
+presentations/
+*.pptx
+*.ppt
+
+# Certificates
+*.pem
+*.crt
+*.key
+*.cer
+*.der
+**/certs/
+
+# Frida traces (can be large)
+research/frida/traces/
+
+# Legacy/Archive
+legacy/
+
+# Reorganization script (one-time use)
+reorganize.sh
+
+# Captured account/user responses (personal data)
+data/responses/_users_*.json
+data/responses/_accounts_*.json
+rower_account_file.json
+rower_user_file.json
+WorkoutHistory.txt
+
+# Rower database copies and transfer bundles
+seaborn.dg.orig
+rower_transfer.tar.gz
+
+# Local backup, device output, AI session logs
+/backup/
+/output/
+session-ses_*.md
+smart_rower_calibration_and_troubleshooint.md
+
+# Stray pip output (unquoted >= in a shell command)
+/=*
+
+# Captured CDN key material
+data/responses/_update_cdn_metadata.json
+data/responses/_images_profiles_meta.json
+
+# Ergatta's workout catalog
+data/workouts/
